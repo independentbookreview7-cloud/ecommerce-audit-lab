@@ -28,3 +28,12 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+
+- Portfolio projects live in `src/lib/portfolio.ts`; pages render from that list. Why: real projects can replace samples by editing one file.
+- A portfolio entry with a fictional brand keeps `isSample: true`; the sample label and notices derive from that flag. Why: sample work must never read as client work.
+- Navigation items and the core service list live in `src/lib/site.ts`. Why: header, footer and pages stay in sync.
+- The site header and footer render in `src/routes/__root.tsx` around `<Outlet />`. Why: one shared layout.
+- The audit request form validates with the schema in `src/lib/audit-request.ts` and inserts into `audit_requests` from the browser; visitors can insert only, never read. Why: requests hold personal details.
+- Colors, fonts and button styles are tokens/utilities in `src/styles.css` (`btn`, `btn-signal`, `eyebrow`, `container-site`); no hard-coded color classes in components. Why: one place to restyle.
