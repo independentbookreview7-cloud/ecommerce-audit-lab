@@ -10,7 +10,7 @@ export function SiteHeader() {
 
   return (
     <header className="sticky top-0 z-40 border-b border-border bg-background/95 backdrop-blur-sm">
-      <div className="container-site flex h-16 items-center justify-between gap-4">
+      <div className="container-site flex h-20 items-center sm:h-24 justify-between gap-4">
         <Link to="/" aria-label="StoreSignal home" onClick={() => setOpen(false)}>
           <Logo />
         </Link>
