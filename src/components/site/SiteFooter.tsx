@@ -8,7 +8,7 @@ export function SiteFooter() {
     <footer className="bg-ink text-ink-foreground">
       <div className="container-site grid gap-10 py-14 md:grid-cols-[1.4fr_1fr_1fr]">
         <div>
-          <Logo />
+          <Logo className="[&_rect:first-child]:fill-ink-foreground [&_rect:nth-child(2)]:fill-ink [&_rect:nth-child(3)]:fill-ink" />
           <p className="mt-4 max-w-sm text-sm leading-relaxed text-ink-muted">
             Research, store audits, optimization and marketing strategy for Shopify merchants.
           </p>
