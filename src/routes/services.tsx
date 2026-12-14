@@ -10,6 +10,7 @@ const DESCRIPTION =
   "Shopify store audits, store optimization, Shopify marketing strategy, and store and product research for Shopify merchants.";
 
 export const Route = createFileRoute("/services")({
+  staticData: { sitemap: true },
   head: () => ({
     meta: [
       { title: TITLE },

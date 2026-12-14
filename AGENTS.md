@@ -37,3 +37,5 @@ use the editor.
 - The site header and footer render in `src/routes/__root.tsx` around `<Outlet />`. Why: one shared layout.
 - The audit request form validates with the schema in `src/lib/audit-request.ts` and inserts into `audit_requests` from the browser; visitors can insert only, never read. Why: requests hold personal details.
 - Colors, fonts and button styles are tokens/utilities in `src/styles.css` (`btn`, `btn-signal`, `eyebrow`, `container-site`); no hard-coded color classes in components. Why: one place to restyle.
+
+- Sitemap URLs derive from router staticData.sitemap decisions and the public portfolio collection in `src/lib/portfolio.ts`; update the sitemap public origin when the hosting address changes. Why: public pages stay discoverable without indexing unknown projects or preview URLs.

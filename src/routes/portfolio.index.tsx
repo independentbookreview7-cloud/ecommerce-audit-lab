@@ -10,6 +10,7 @@ const DESCRIPTION =
   "Demonstration portfolio of Shopify store audits, optimization, design, product pages, SEO, marketing campaigns and research from StoreSignal.";
 
 export const Route = createFileRoute("/portfolio/")({
+  staticData: { sitemap: true },
   validateSearch: (search: Record<string, unknown>): { category?: string } => {
     const category = search["category"];
     return typeof category === "string" ? { category } : {};

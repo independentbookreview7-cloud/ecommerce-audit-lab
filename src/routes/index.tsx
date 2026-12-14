@@ -11,6 +11,7 @@ const DESCRIPTION =
   "StoreSignal supports Shopify merchants with research, store audits, optimization and marketing strategy. Request a Shopify audit or consultation.";
 
 export const Route = createFileRoute("/")({
+  staticData: { sitemap: true },
   head: () => ({
     meta: [
       { title: TITLE },

@@ -8,6 +8,7 @@ const DESCRIPTION =
   "Request a Shopify store audit or consultation from StoreSignal. Tell us about your Shopify store and what you would like help with.";
 
 export const Route = createFileRoute("/contact")({
+  staticData: { sitemap: true },
   head: () => ({
     meta: [
       { title: TITLE },

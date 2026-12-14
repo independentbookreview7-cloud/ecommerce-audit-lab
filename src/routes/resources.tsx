@@ -8,6 +8,7 @@ const DESCRIPTION =
   "Short, practical checklists for Shopify store owners: store self-review, product pages, Shopify SEO basics and preparing for paid advertising.";
 
 export const Route = createFileRoute("/resources")({
+  staticData: { sitemap: true },
   head: () => ({
     meta: [
       { title: TITLE },

@@ -11,6 +11,7 @@ const DESCRIPTION =
   "Shopify marketing strategy from StoreSignal: SEO, social media, email, paid advertising research and product promotion for Shopify merchants.";
 
 export const Route = createFileRoute("/shopify-marketing")({
+  staticData: { sitemap: true },
   head: () => ({
     meta: [
       { title: TITLE },

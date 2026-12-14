@@ -8,6 +8,7 @@ const DESCRIPTION =
   "StoreSignal is an independent service for Shopify merchants, focused on research, store audits, optimization and marketing strategy.";
 
 export const Route = createFileRoute("/about")({
+  staticData: { sitemap: true },
   head: () => ({
     meta: [
       { title: TITLE },
